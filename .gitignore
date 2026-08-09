@@ -1,0 +1,7 @@
+node_modules/
+
+# Secrets（通知先URL・トークンはスクリプトプロパティに保存し、コードに書かない）
+.env
+.env.*
+!.env.example
+.clasp.json
